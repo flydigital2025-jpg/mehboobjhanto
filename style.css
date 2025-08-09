@@ -1,0 +1,17 @@
+
+body { font-family: Arial, sans-serif; background: #f2f6fb; color: #222; display:flex; justify-content:center; padding:20px; }
+#game { width: 980px; background: #fff; padding:20px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); border-radius:12px; }
+h1 { margin:0 0 12px 0; }
+#actions { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:8px; }
+.action { width: calc(33% - 10px); background:#eef3ff; padding:8px; border-radius:8px; }
+.needle { height:14px; background:#ddd; position:relative; border-radius:8px; overflow:hidden; margin-top:6px; }
+.needle .bar { height:100%; width:4%; background:#3b82f6; position:absolute; left:0; top:0; }
+.target { position:absolute; height:100%; width:6%; background:rgba(16,185,129,0.25); right:0; top:0; border-left:1px dashed rgba(0,0,0,0.06); }
+.hidden { display:none; }
+#timer { margin-bottom:6px; }
+#track { border:1px solid #e3e8ef; background:linear-gradient(#fff,#f8fbff); padding:8px; border-radius:8px; }
+canvas { background: linear-gradient(#cfe9ff,#ffffff); display:block; margin:0 auto; border-radius:6px; }
+#controls { margin-top:8px; display:flex; gap:8px; justify-content:center; }
+button { padding:8px 12px; border-radius:8px; border:1px solid #cbd5e1; background:#fff; cursor:pointer; }
+button:active { transform:translateY(1px); }
+footer { margin-top:10px; font-size:12px; color:#555; text-align:center; }

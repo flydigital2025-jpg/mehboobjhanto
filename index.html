@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Horse Rush - Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <h1>Horse Rush — Demo</h1>
+    <div id="ui">
+      <div id="pre-race">
+        <h2>Pre-race Skill Test (6 actions) — 30s</h2>
+        <div id="actions"></div>
+        <div id="timer">Time left: <span id="time-left">30</span>s</div>
+        <button id="start-test" disabled>Start Race</button>
+        <div id="test-status"></div>
+      </div>
+
+      <div id="race" class="hidden">
+        <h2>Race</h2>
+        <div id="track">
+          <canvas id="raceCanvas" width="900" height="220"></canvas>
+        </div>
+        <div id="controls">
+          <button id="btn-back">◀ Back</button>
+          <button id="btn-forward">▶ Forward</button>
+          <button id="neck-bend" class="hidden">Neck Bend (Final)</button>
+        </div>
+        <div id="race-info"></div>
+        <button id="play-again" class="hidden">Play Again</button>
+      </div>
+    </div>
+    <footer>Controls: Use on-screen buttons. Demo uses simple graphics.</footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
